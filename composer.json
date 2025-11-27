@@ -1,0 +1,65 @@
+{
+    "name": "xerxes/s3-move",
+    "description": "A Laravel package to migrate files from local storage to Amazon S3 with smart duplicate detection",
+    "keywords": [
+        "laravel",
+        "s3",
+        "aws",
+        "migration",
+        "file-migration",
+        "storage",
+        "cloud"
+    ],
+    "homepage": "https://github.com/xerxes-on/s3-move-laravel",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Xerxes",
+            "email": "xxx@xerxes.io",
+            "homepage": "https://github.com/xerxes-on",
+            "role": "Developer"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/xerxes-on/s3-move-laravel/issues",
+        "source": "https://github.com/xerxes-on/s3-move-laravel"
+    },
+    "require": {
+        "php": "^8.1|^8.2|^8.3|^8.4",
+        "illuminate/container": "^10.0|^11.0|^12.0",
+        "illuminate/contracts": "^10.0|^11.0|^12.0",
+        "illuminate/filesystem": "^10.0|^11.0|^12.0",
+        "illuminate/support": "^10.0|^11.0|^12.0",
+        "league/flysystem-aws-s3-v3": "^3.0"
+    },
+    "require-dev": {
+        "orchestra/testbench": "^8.0|^9.0|^10.0",
+        "pestphp/pest": "^2.0|^3.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Xerxes\\S3Move\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Xerxes\\S3Move\\Tests\\": "tests"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Xerxes\\S3Move\\ServiceProvider"
+            ],
+            "aliases": {
+                "FileCollector": "Xerxes\\S3Move\\Facades\\FileCollector",
+                "S3Migrator": "Xerxes\\S3Move\\Facades\\S3Migrator"
+            }
+        }
+    },
+    "config": {
+        "sort-packages": true
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true
+}
